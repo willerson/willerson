@@ -1,18 +1,12 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
-<p align="left"> 
-  Sou Willerson, mas me chamam de Will, gosto de tecnologia, futebol, filmes, séries, política, finanças, Jogos de tabuleiro. Atuamente sou <strong>Desenvolvedor Front-end</strong> com conhecimento nas seguintes tecnologias e temas que abordam o background da stack:<br><br>
-<strong>TypeScript · React.js · Tailwind CSS · WordPress · MySQL · Node.js · GitHub · SASS · Bootstrap · Responsive web design · Design Patterns.</strong>
-
-  E venho estudando para aprender mais sobre Next.js. 
+<p align="left">
+  Olá, sou Willerson, <strong>Desenvolvedor Fullstack</strong> formado em Design Gráfico (2008) e Bacharel em Publicidade e Propaganda, com formação técnica em Tecnologia da Informação pela ETEC, focada em Desenvolvimento de Software, e atualmente curso Engenharia de Software. Possuo experiência em desenvolvimento web com HTML, CSS, JavaScript, React.js, Vue.js, Laravel e PHP, além de conhecimentos em Node.js no backend, tendo atuado em agência de publicidade e marketing, software house e, atualmente, em uma universidade, com foco na análise e solução de problemas dos usuários, buscando novos desafios e oportunidades para continuar evoluindo profissionalmente.
+<strong>Reactjs, Javascript, Laravel, PHP, HTML5, CSS3, Typescript, Nextjs, Vuejs, Bootstrap, Tailwind, SASS, Jquery, git, Docker, MySQL</strong>
 </p>
 
 <p align="left">
-  🦄 Linguagens: **Javascript.**
-</p>
-
-<p align="left">
-  💼 Ferramentas: **VSCODE, Figma, Adobe XD, Docker, MySql Workbench.**
+  💼 Ferramentas: **VSCODE, PHPStorm, Figma, Adobe XD, Docker, MySql Workbench.**
 </p>
 
 <p align="left">
@@ -25,3 +19,4 @@
   <a href="https://www.linkedin.com/in/willerson-miranda/" title="LinkedIn">
   <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
 </p>
+
