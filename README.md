@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p align="left">
-  Olá, sou Willerson, <strong>Fullstack Developer</strong> formado em Design Gráfico (2008) e Bacharel em Publicidade e Propaganda, com formação técnica em Tecnologia da Informação pela ETEC, focada em Desenvolvimento de Software, e atualmente curso Engenharia de Software. Possuo experiência em desenvolvimento web com HTML, CSS, JavaScript, React.js, Vue.js, Laravel e PHP, além de conhecimentos em Node.js no backend, tendo atuado em agência de publicidade e marketing, software house e, atualmente, em uma universidade, com foco na análise e solução de problemas dos usuários, buscando novos desafios e oportunidades para continuar evoluindo profissionalmente.
+  Olá, sou Willerson, <strong>Full Stack Developer</strong> formado em Design Gráfico (2008) e Bacharel em Publicidade e Propaganda, com formação técnica em Tecnologia da Informação pela ETEC, focada em Desenvolvimento de Software, e atualmente curso Engenharia de Software. Possuo experiência em desenvolvimento web com HTML, CSS, JavaScript, React.js, Vue.js, Laravel e PHP, além de conhecimentos em Node.js no backend, tendo atuado em agência de publicidade e marketing, software house e, atualmente, em uma universidade, com foco na análise e solução de problemas dos usuários, buscando novos desafios e oportunidades para continuar evoluindo profissionalmente.
 <strong>Reactjs, Javascript, Laravel, PHP, HTML5, CSS3, Typescript, Nextjs, Vuejs, Bootstrap, Tailwind, SASS, Jquery, git, Docker, MySQL</strong>
 </p>
 
@@ -19,5 +19,6 @@
   <a href="https://www.linkedin.com/in/willerson-miranda/" title="LinkedIn">
   <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
 </p>
+
 
 
