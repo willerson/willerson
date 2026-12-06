@@ -1,12 +1,12 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p align="left">
-  Olá, sou Willerson, <strong>Full Stack Developer</strong> formado em Design Gráfico (2008) e Bacharel em Publicidade e Propaganda, com formação técnica em Tecnologia da Informação pela ETEC, focada em Desenvolvimento de Software, e atualmente curso Engenharia de Software. Possuo experiência em desenvolvimento web com HTML, CSS, JavaScript, React.js, Vue.js, Laravel e PHP, além de conhecimentos em Node.js no backend, tendo atuado em agência de publicidade e marketing, software house e, atualmente, em uma universidade, com foco na análise e solução de problemas dos usuários, buscando novos desafios e oportunidades para continuar evoluindo profissionalmente.
-<strong>Reactjs, Javascript, Laravel, PHP, HTML5, CSS3, Typescript, Nextjs, Vuejs, Bootstrap, Tailwind, SASS, Jquery, git, Docker, MySQL</strong>
+  Olá, sou Willerson, <strong>Full Stack Developer</strong> formado em Design Gráfico (2008) e Bacharel em Publicidade e Propaganda, com formação técnica em Tecnologia da Informação pela ETEC, focada em Desenvolvimento de Software, e atualmente curso Engenharia de Software. Possuo experiência em desenvolvimento web com HTML, CSS, JavaScript, React.js, Vue.js, Laravel e PHP, além de conhecimentos em Node.js no backend, tendo atuado em agência de publicidade e marketing, software house e, atualmente, em uma universidade, com foco na análise e solução de problemas dos usuários, buscando novos desafios e oportunidades para continuar evoluindo profissionalmente.<br/><br/>
+<strong>Reactjs, Javascript, Laravel, PHP, HTML5, CSS3, Typescript, Nextjs, Vuejs, Bootstrap, Tailwind, SASS, Jquery, git, Docker, MySQL, PostgreSQL, Oracle</strong>
 </p>
 
 <p align="left">
-  💼 Ferramentas: **VSCODE, PHPStorm, Figma, Adobe XD, Docker, MySql Workbench.**
+  💼 Ferramentas: <strong>VSCODE, PHPStorm, Figma, Adobe XD, Docker, MySql Workbench.</strong>
 </p>
 
 <p align="left">
